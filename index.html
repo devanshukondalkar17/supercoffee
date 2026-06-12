@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Noir — Artisan Coffee & Patisserie</title>
+    <meta name="description"
+        content="Maison Noir — An exquisite artisan coffee and patisserie experience. Handcrafted beverages, fine pastries, and an atmosphere of understated luxury.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">M</div>
+            <div class="preloader-text">Maison Noir</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">M</span>
+                <span class="logo-text">Maison Noir</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#reserve" class="nav-link nav-link-cta">Reserve a Table</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1920&q=80"
+                alt="Luxury cafe interior" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">Est. 2019 — Paris</div>
+            <h1 class="hero-title reveal">
+                <span class="line">Where Coffee</span>
+                <span class="line">Becomes <em>Art</em></span>
+            </h1>
+            <p class="hero-subtitle reveal">An exquisite sanctuary for the discerning palate. Handcrafted beverages,
+                fine patisserie, and an atmosphere of understated luxury.</p>
+            <div class="hero-actions reveal">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#reserve" class="btn btn-outline">Book a Table</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-strip">
+        <div class="marquee-content">
+            <span>✦ Artisan Coffee</span>
+            <span>✦ French Patisserie</span>
+            <span>✦ Single Origin Beans</span>
+            <span>✦ Handcrafted Daily</span>
+            <span>✦ Premium Experience</span>
+            <span>✦ Artisan Coffee</span>
+            <span>✦ French Patisserie</span>
+            <span>✦ Single Origin Beans</span>
+            <span>✦ Handcrafted Daily</span>
+            <span>✦ Premium Experience</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main reveal">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+                            alt="Artisan coffee preparation">
+                    </div>
+                    <div class="about-img-accent reveal">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80"
+                            alt="Latte art">
+                    </div>
+                    <div class="about-float-card reveal">
+                        <div class="float-number">7+</div>
+                        <div class="float-label">Years of<br>Excellence</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-label reveal">Our Story</div>
+                    <h2 class="section-title reveal">Crafted with <em>Passion,</em><br>Served with Grace</h2>
+                    <p class="about-text reveal">Born in the heart of Paris, Maison Noir is more than a café — it is a
+                        philosophy. We believe that every cup of coffee should tell a story, every pastry should be a
+                        masterpiece, and every moment spent with us should feel like an escape from the ordinary.</p>
+                    <p class="about-text reveal">Our beans are sourced from the finest single-origin estates across
+                        Ethiopia, Colombia, and Guatemala. Each batch is roasted in-house with meticulous care, ensuring
+                        a flavor profile that is both complex and unforgettable.</p>
+                    <div class="about-stats reveal">
+                        <div class="stat">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Coffee Origins</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Menu Items</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="12">0</div>
+                            <div class="stat-label">Expert Baristas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Strip -->
+    <section class="features-strip">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M8 38h32M12 28c0-8 4-14 12-14s12 6 12 14M16 28v4a2 2 0 002 2h12a2 2 0 002-2v-4M36 22h4a4 4 0 010 8h-4" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Single Origin</h3>
+                    <p class="feature-text">Beans sourced directly from award-winning estates worldwide</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="24" cy="24" r="18" />
+                            <path d="M24 12v12l8 8" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Roasted Daily</h3>
+                    <p class="feature-text">Small-batch roasting every morning ensures peak freshness</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M6 36l8-24h4l4 12 4-12h4l8 24" />
+                            <path d="M10 28h28" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Master Baristas</h3>
+                    <p class="feature-text">World-class baristas crafting every cup to perfection</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M24 6l6 12h14l-10 8 4 14-14-10-14 10 4-14L4 18h14z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Award Winning</h3>
+                    <p class="feature-text">Recognized for excellence in taste, service, and ambiance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal">The Menu</div>
+                <h2 class="section-title reveal">Curated for the<br><em>Connoisseur</em></h2>
+                <p class="section-subtitle reveal">Each creation is a testament to our relentless pursuit of perfection
+                </p>
+            </div>
+
+            <div class="menu-tabs reveal">
+                <button class="menu-tab active" data-tab="coffee">Coffee</button>
+                <button class="menu-tab" data-tab="pastry">Patisserie</button>
+                <button class="menu-tab" data-tab="brunch">Brunch</button>
+                <button class="menu-tab" data-tab="drinks">Beverages</button>
+            </div>
+
+            <div class="menu-panels">
+                <div class="menu-panel active" id="panel-coffee">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=400&q=80"
+                                    alt="Espresso">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Estate Espresso</h3>
+                                    <span class="menu-price">$5.50</span>
+                                </div>
+                                <p>Double shot of our signature house blend, rich and full-bodied</p>
+                                <span class="menu-tag">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80"
+                                    alt="Cortado">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Velvet Cortado</h3>
+                                    <span class="menu-price">$6.50</span>
+                                </div>
+                                <p>Equal parts espresso and steamed milk, silky smooth finish</p>
+                                <span class="menu-tag">Popular</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&q=80"
+                                    alt="Pour Over">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Single Origin Pour Over</h3>
+                                    <span class="menu-price">$8.00</span>
+                                </div>
+                                <p>Seasonal single origin, hand-poured with precision</p>
+                                <span class="menu-tag">Premium</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80"
+                                    alt="Cold Brew">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Noir Cold Brew</h3>
+                                    <span class="menu-price">$7.00</span>
+                                </div>
+                                <p>24-hour steeped, served over hand-cut ice with vanilla notes</p>
+                                <span class="menu-tag">Bestseller</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-panel" id="panel-pastry">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=400&q=80"
+                                    alt="Croissant">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Butter Croissant</h3>
+                                    <span class="menu-price">$4.50</span>
+                                </div>
+                                <p>72-hour fermented dough, French Charentes butter, golden layers</p>
+                                <span class="menu-tag">Classic</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&q=80"
+                                    alt="Macarons">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Parisian Macarons</h3>
+                                    <span class="menu-price">$3.50</span>
+                                </div>
+                                <p>Almond meringue shells with artisan ganache filling</p>
+                                <span class="menu-tag">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&q=80"
+                                    alt="Tart">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Citron Tart</h3>
+                                    <span class="menu-price">$6.00</span>
+                                </div>
+                                <p>Meyer lemon curd, torched Swiss meringue, sablé crust</p>
+                                <span class="menu-tag">Chef's Pick</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80"
+                                    alt="Eclair">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Chocolate Éclair</h3>
+                                    <span class="menu-price">$5.50</span>
+                                </div>
+                                <p>Valrhona dark chocolate, pastry cream, cocoa glaze</p>
+                                <span class="menu-tag">Popular</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-panel" id="panel-brunch">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&q=80"
+                                    alt="Avocado Toast">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Avocado Royale</h3>
+                                    <span class="menu-price">$14.00</span>
+                                </div>
+                                <p>Sourdough, hass avocado, poached egg, truffle oil, microgreens</p>
+                                <span class="menu-tag">Bestseller</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80"
+                                    alt="Pancakes">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Buttermilk Soufflé Pancakes</h3>
+                                    <span class="menu-price">$16.00</span>
+                                </div>
+                                <p>Triple stack, maple bourbon syrup, crème fraîche, berries</p>
+                                <span class="menu-tag">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400&q=80"
+                                    alt="Eggs Benedict">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Eggs Noir Benedict</h3>
+                                    <span class="menu-price">$18.00</span>
+                                </div>
+                                <p>Smoked salmon, brioche, hollandaise, caviar garnish</p>
+                                <span class="menu-tag">Premium</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80"
+                                    alt="French Toast">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Brioche French Toast</h3>
+                                    <span class="menu-price">$15.00</span>
+                                </div>
+                                <p>Caramelized brioche, vanilla bean custard, seasonal compote</p>
+                                <span class="menu-tag">Classic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-panel" id="panel-drinks">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80"
+                                    alt="Matcha">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Ceremonial Matcha</h3>
+                                    <span class="menu-price">$7.50</span>
+                                </div>
+                                <p>First-harvest Uji matcha, oat milk, whisked to perfection</p>
+                                <span class="menu-tag">Popular</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&q=80"
+                                    alt="Hot Chocolate">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Noir Hot Chocolate</h3>
+                                    <span class="menu-price">$8.00</span>
+                                </div>
+                                <p>Valrhona 70% cacao, house-made marshmallow, gold dust</p>
+                                <span class="menu-tag">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&q=80"
+                                    alt="Chai">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Spiced Chai Latte</h3>
+                                    <span class="menu-price">$6.50</span>
+                                </div>
+                                <p>House-blend masala chai, steamed milk, cardamom, star anise</p>
+                                <span class="menu-tag">Warming</span>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed514?w=400&q=80"
+                                    alt="Fresh Juice">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Citrus Sunrise</h3>
+                                    <span class="menu-price">$9.00</span>
+                                </div>
+                                <p>Blood orange, grapefruit, turmeric, ginger, honey</p>
+                                <span class="menu-tag">Fresh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Quote -->
+    <section class="parallax-quote">
+        <div class="parallax-bg">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1920&q=80" alt="Coffee atmosphere">
+        </div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <blockquote class="reveal">
+                <p>"Coffee is far more than a beverage. It is an invitation to life, disguised as a cup of warm liquid."
+                </p>
+                <cite>— The Maison Noir Philosophy</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal">Gallery</div>
+                <h2 class="section-title reveal">Moments of<br><em>Indulgence</em></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-tall reveal">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80"
+                        alt="Coffee being poured">
+                    <div class="gallery-overlay">
+                        <span>The Pour</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=600&q=80"
+                        alt="Pastry display">
+                    <div class="gallery-overlay">
+                        <span>Patisserie</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80" alt="Cafe interior">
+                    <div class="gallery-overlay">
+                        <span>The Space</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide reveal">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+                        alt="Barista at work">
+                    <div class="gallery-overlay">
+                        <span>Craftsmanship</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80"
+                        alt="Coffee beans">
+                    <div class="gallery-overlay">
+                        <span>The Beans</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-tall reveal">
+                    <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600&q=80" alt="Latte art">
+                    <div class="gallery-overlay">
+                        <span>Latte Art</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal">Testimonials</div>
+                <h2 class="section-title reveal">What Our Guests <em>Say</em></h2>
+            </div>
+            <div class="testimonials-slider reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-quote">"An absolutely transcendent coffee experience. The Estate Espresso
+                            is, without exaggeration, the finest espresso I've ever tasted. The ambiance transports you
+                            to a Parisian salon."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">SC</div>
+                            <div>
+                                <div class="testimonial-name">Sophie Cartier</div>
+                                <div class="testimonial-role">Food Critic, Le Monde</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-quote">"Every detail at Maison Noir speaks of obsessive quality — from the
+                            hand-thrown ceramics to the perfectly tempered chocolate in their éclairs. A must-visit for
+                            anyone with a refined palate."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">JM</div>
+                            <div>
+                                <div class="testimonial-name">James Moreau</div>
+                                <div class="testimonial-role">Michelin Guide Contributor</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-quote">"I visit Maison Noir every morning. It's become my creative
+                            sanctuary. The pour-over coffee is liquid poetry, and the staff treats every guest as if
+                            they're the most important person in the room."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">AL</div>
+                            <div>
+                                <div class="testimonial-name">Amélie Laurent</div>
+                                <div class="testimonial-role">Interior Designer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="testimonial-btn" id="prevBtn" aria-label="Previous testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 5l-7 7 7 7" />
+                        </svg>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn" id="nextBtn" aria-label="Next testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserve" class="section reserve">
+        <div class="container">
+            <div class="reserve-grid">
+                <div class="reserve-info">
+                    <div class="section-label reveal">Reservation</div>
+                    <h2 class="section-title reveal">Reserve Your <em>Experience</em></h2>
+                    <p class="reserve-text reveal">Secure your place at Maison Noir. Whether it's an intimate morning
+                        coffee or an lavish brunch gathering, we ensure every visit is extraordinary.</p>
+                    <div class="reserve-details reveal">
+                        <div class="reserve-detail">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 4" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Opening Hours</strong>
+                                <p>Mon – Fri: 7:00 AM – 9:00 PM<br>Sat – Sun: 8:00 AM – 10:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="reserve-detail">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Location</strong>
+                                <p>42 Rue de Rivoli<br>75001 Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="reserve-detail">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Contact</strong>
+                                <p>+33 1 42 60 82 00<br>reservations@maisonnoir.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reserve-form-wrapper reveal">
+                    <form class="reserve-form" id="reserveForm">
+                        <div class="form-group">
+                            <input type="text" id="formName" required placeholder=" ">
+                            <label for="formName">Full Name</label>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="formEmail" required placeholder=" ">
+                                <label for="formEmail">Email</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="formPhone" placeholder=" ">
+                                <label for="formPhone">Phone</label>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="formDate" required>
+                                <label for="formDate" class="label-active">Date</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="formTime" required>
+                                <label for="formTime" class="label-active">Time</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select id="formGuests" required>
+                                <option value="" disabled selected></option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6+ Guests</option>
+                            </select>
+                            <label for="formGuests" class="label-active">Number of Guests</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="formMessage" rows="3" placeholder=" "></textarea>
+                            <label for="formMessage">Special Requests</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitReserve">
+                            <span>Confirm Reservation</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✓</div>
+                        <h3>Reservation Confirmed</h3>
+                        <p>Thank you! We look forward to welcoming you at Maison Noir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">M</span>
+                        <span class="logo-text">Maison Noir</span>
+                    </div>
+                    <p class="footer-tagline">An exquisite artisan coffee & patisserie experience since 2019.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M13.232 10.232L20 4" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <a href="#about">Our Story</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#reserve">Reservations</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Visit Us</h4>
+                    <p>42 Rue de Rivoli<br>75001 Paris, France</p>
+                    <p>Mon – Fri: 7AM – 9PM<br>Sat – Sun: 8AM – 10PM</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="tel:+33142608200">+33 1 42 60 82 00</a>
+                    <a href="mailto:hello@maisonnoir.com">hello@maisonnoir.com</a>
+                    <a href="mailto:reservations@maisonnoir.com">reservations@maisonnoir.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maison Noir. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
